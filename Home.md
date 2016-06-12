@@ -56,7 +56,7 @@ A3:Buttonを押すとD2:ErrLEDをOFFにします。
 Arduinoを使った、シンプルなXFDです。
 
 配線図
-![配線図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/AlarmBoy_Fritzing.png)
+![配線図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/AlarmBoy_Fritzing.jpg)
 
 概念図
 ![概念図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/Overview.jpg)
