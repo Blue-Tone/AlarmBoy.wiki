@@ -17,7 +17,7 @@
         <td>D3</td>
         <td>d</td>
         <td>D</td>
-        <td>Warning</td>
+        <td>Warn</td>
     </tr>
     <tr>
         <td>D4</td>
