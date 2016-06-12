@@ -13,6 +13,42 @@
         <td>C</td>
         <td>Err(点滅)</td>
     </tr>
+    <tr>
+        <td>D3</td>
+        <td>d</td>
+        <td>D</td>
+        <td>Warning</td>
+    </tr>
+    <tr>
+        <td>D3</td>
+        <td>d</td>
+        <td>D</td>
+        <td>Warning</td>
+    </tr>
+    <tr>
+        <td>D3</td>
+        <td>d</td>
+        <td>D</td>
+        <td>Warning</td>
+    </tr>
+    <tr>
+        <td>D3</td>
+        <td>d</td>
+        <td>D</td>
+        <td>Warning</td>
+    </tr>
+    <tr>
+        <td>D3</td>
+        <td>d</td>
+        <td>D</td>
+        <td>Warning</td>
+    </tr>
+    <tr>
+        <td>D3</td>
+        <td>d</td>
+        <td>D</td>
+        <td>Warning</td>
+    </tr>
 </table>
 
 Welcome to the AlarmBoy wiki!
