@@ -41,7 +41,7 @@
         <td>D9</td>
         <td>j</td>
         <td>J</td>
-        <td>Building</td>
+        <td>Building(点滅)</td>
     </tr>
     <tr>
         <td>A5</td>
