@@ -47,11 +47,11 @@
         <td>A5</td>
         <td>t</td>
         <td>T</td>
-        <td>Soung t:NG T:OK</td>
+        <td>Sound t:NG T:OK</td>
     </tr>
 </table>
 
-Welcome to the AlarmBoy wiki!
+A3:Buttonを押すとD2:ErrLEDをOFFにします。
 
 Arduinoを使った、シンプルなXFDです。
 
