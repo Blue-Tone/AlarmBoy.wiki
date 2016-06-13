@@ -62,6 +62,18 @@ Arduinoを使った、シンプルなXFDです。
 ![概念図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/Overview.jpg)
 
 
-ToDo： 
-バッチ 
-Jenkins設定 
+#設定
+##node-serialport設定
+nodeインストール
+NODE_PATH 環境変数にパスを登録。windows 7 の場合, C:/Users/ユーザー名/AppData/Roaming/npm/node_modules
+npm install -g serialport
+
+確認
+C:\AlarmBoy\tool\win\node-serialport\SerialTest.bat
+を実行
+
+##Jenkins設定 
+###プラグイン
+Post build task　https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
+
+api token設定
