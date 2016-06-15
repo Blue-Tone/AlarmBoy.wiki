@@ -1,17 +1,17 @@
-コマンド一覧 
+###Commands
 
 <table>
     <tr>
         <td>Pin</td>
         <td>ON</td>
         <td>OFF</td>
-        <td>備考</td>
+        <td>Remarks</td>
     </tr>
     <tr>
         <td>D2</td>
         <td>c</td>
         <td>C</td>
-        <td>Err(点滅)</td>
+        <td>Err(Blink)</td>
     </tr>
     <tr>
         <td>D3</td>
@@ -41,7 +41,7 @@
         <td>D9</td>
         <td>j</td>
         <td>J</td>
-        <td>Building(点滅)</td>
+        <td>Building(Blink)</td>
     </tr>
     <tr>
         <td>A5</td>
@@ -51,29 +51,26 @@
     </tr>
 </table>
 
-A3:Buttonを押すとD2:ErrLEDをOFFにします。
+push A3:Button,then D2:Blink OFF.
 
-Arduinoを使った、シンプルなXFDです。
-
-配線図
+###Wiring diagram
 ![配線図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/AlarmBoy_Fritzing.jpg)
 
-概念図
+###OverView
 ![概念図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/Overview.jpg)
 
 
-#設定
-##node-serialport設定
-nodeインストール
-NODE_PATH 環境変数にパスを登録。windows 7 の場合, C:/Users/ユーザー名/AppData/Roaming/npm/node_modules
+#SetUp
+##node-serialport
+instal node
 npm install -g serialport
 
-確認
+##_config.bat
+NODE_PATH,COM port number,api token
+
+###Setup Test
 C:\AlarmBoy\tool\win\node-serialport\SerialTest.bat
-を実行
 
-##Jenkins設定 
-###プラグイン
+##Jenkins Setting
+###install Plugin
 Post build task　https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
-
-api token設定
