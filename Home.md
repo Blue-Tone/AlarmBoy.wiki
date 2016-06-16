@@ -1,3 +1,46 @@
+
+###Wiring diagram
+![配線図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/AlarmBoy_Fritzing.jpg)
+
+###OverView
+![概念図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/Overview.jpg)
+
+###Demo
+[![Demo](http://img.youtube.com/vi/rYR4N6fq2Xw/0.jpg)](https://www.youtube.com/watch?v=rYR4N6fq2Xw)
+
+#SetUp
+##node-serialport
+instal node.
+npm install -g serialport
+
+##_config.bat
+NODE_PATH,COM port number,api token
+
+###Setup Test
+C:\AlarmBoy\tool\win\node-serialport\SerialTest.bat
+
+##Jenkins Setting
+###install Plugin
+Post build task 
+https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
+
+###add 3task
+1. before build
+
+    call C:\AlarmBoy\tool\win\node-serialport\BuildOn.bat
+
+2. after build,before test
+
+    call C:\AlarmBoy\tool\win\node-serialport\testingOn.bat 
+
+    call C:\AlarmBoy\tool\win\node-serialport\BuildOff.bat
+
+3. after publish test result
+
+    set JOB_URL=http://[Jenkins URL]/job/TestJob/ 
+
+    call C:\AlarmBoy\tool\win\postBuild.bat
+
 ###Commands
 
 <table>
@@ -53,46 +96,5 @@
 
 push A3:Button,then D2:Blink OFF.
 
-###Wiring diagram
-![配線図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/AlarmBoy_Fritzing.jpg)
-
-###OverView
-![概念図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/Overview.jpg)
-
-###Demo
-[![Demo](http://img.youtube.com/vi/rYR4N6fq2Xw/0.jpg)](https://www.youtube.com/watch?v=rYR4N6fq2Xw)
-
-#SetUp
-##node-serialport
-instal node.
-npm install -g serialport
-
-##_config.bat
-NODE_PATH,COM port number,api token
-
-###Setup Test
-C:\AlarmBoy\tool\win\node-serialport\SerialTest.bat
-
-##Jenkins Setting
-###install Plugin
-Post build task 
-https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
-
-###add 3task
-1. before build
-
-    call C:\AlarmBoy\tool\win\node-serialport\BuildOn.bat
-
-2. after build,before test
-
-    call C:\AlarmBoy\tool\win\node-serialport\testingOn.bat 
-
-    call C:\AlarmBoy\tool\win\node-serialport\BuildOff.bat
-
-3. after publish test result
-
-    set JOB_URL=http://[Jenkins URL]/job/TestJob/ 
-
-    call C:\AlarmBoy\tool\win\postBuild.bat
 
 #for Linux and Mac Soon!!
