@@ -1,6 +1,6 @@
-github https://github.com/Blue-Tone/AlarmBoy 
-AlarmBoy is Arduino Simple XFD.Open source hardware and software.
-for Jenkins,Server monitoring,mail alart,etc...
+AlarmBoy is Arduino Simple XFD.Open source hardware and software.  
+for Jenkins,Server monitoring,mail alart,etc...  
+github page https://github.com/Blue-Tone/AlarmBoy  
 
 ###Wiring diagram
 ![配線図](https://raw.github.com/wiki/Blue-Tone/AlarmBoy/images/AlarmBoy_Fritzing.jpg)
