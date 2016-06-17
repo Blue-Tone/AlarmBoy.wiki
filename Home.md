@@ -14,8 +14,8 @@ http://youtu.be/rYR4N6fq2Xw
 
 #SetUp
 ##node-serialport
-instal node.
-npm install -g serialport
+instal node.  
+`npm install -g serialport`
 
 ##_config.bat
 NODE_PATH,COM port number,api token
@@ -29,21 +29,16 @@ Post build task
 https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
 
 ###add 3task
-1. before build
+1. before build  
+`call C:\AlarmBoy\tool\win\node-serialport\BuildOn.bat`
 
-    call C:\AlarmBoy\tool\win\node-serialport\BuildOn.bat
+2. after build,before test  
+`call C:\AlarmBoy\tool\win\node-serialport\testingOn.bat`  
+`call C:\AlarmBoy\tool\win\node-serialport\BuildOff.bat`
 
-2. after build,before test
-
-    call C:\AlarmBoy\tool\win\node-serialport\testingOn.bat 
-
-    call C:\AlarmBoy\tool\win\node-serialport\BuildOff.bat
-
-3. after publish test result
-
-    set JOB_URL=http://[Jenkins URL]/job/TestJob/ 
-
-    call C:\AlarmBoy\tool\win\postBuild.bat
+3. after publish test result  
+`set JOB_URL=http://[Jenkins URL]/job/TestJob/`  
+`call C:\AlarmBoy\tool\win\postBuild.bat`
 
 ##Commands
 
