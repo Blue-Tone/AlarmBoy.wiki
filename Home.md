@@ -41,7 +41,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
 `call C:\AlarmBoy\tool\win\postBuild.bat`
 
 PipeLineScript  
-`sh 'bash /Users/yukio/AlarmBoy/tool/linux_mac/node-serialport/BuildOn.sh'`
+`sh 'bash /Users/[username]/AlarmBoy/tool/linux_mac/node-serialport/BuildOn.sh'`
 
 ##Commands
 
