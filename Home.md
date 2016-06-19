@@ -40,6 +40,9 @@ https://wiki.jenkins-ci.org/display/JENKINS/Post+build+task
 `set JOB_URL=http://[Jenkins URL]/job/TestJob/`  
 `call C:\AlarmBoy\tool\win\postBuild.bat`
 
+PipeLineScript  
+`sh 'bash /Users/yukio/AlarmBoy/tool/linux_mac/node-serialport/BuildOn.sh'`
+
 ##Commands
 
 <table>
