@@ -99,4 +99,4 @@ PipeLineScript
 push A3:Button,then D2:Blink OFF.
 
 
-#for Linux and Mac Soon!!
+### 16/06/20. sh for Linux and Mac Released!
